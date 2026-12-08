@@ -21,7 +21,7 @@ jobs:
         with:
           node-version: '24'
           package-manager-cache: false
-      - uses: pnpm/action-setup@f53f5227a9e83886ab598c617f3c170fab62f0d3 # v6
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
       - run: pnpm install --no-frozen-lockfile
       - run: pnpm check
       - run: pnpm pack --pack-destination .release
@@ -41,7 +41,7 @@ jobs:
           node-version: '24'
           registry-url: https://registry.npmjs.org
           package-manager-cache: false
-      - uses: pnpm/action-setup@f53f5227a9e83886ab598c617f3c170fab62f0d3 # v6
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
       - run: python3 tools/check-release.py
       - run: pnpm install --no-frozen-lockfile
       - run: pnpm check
