@@ -1,0 +1,48 @@
+{
+  "name": "@besmartandpro/mypassport.network-client",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Server-side mypassport.network client based on openid-client",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./ui/sign-in.css": "./ui/sign-in.css",
+    "./ui/mypassport-mark.png": "./ui/mypassport-mark.png",
+    "./ui/labels.json": "./ui/labels.json"
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "ui",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "pnpm build && node --test test/*.test.mjs",
+    "prepack": "pnpm build",
+    "check": "pnpm test"
+  },
+  "dependencies": {
+    "openid-client": "^6.8.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.9",
+    "@types/node": "^22",
+    "jose": "^6"
+  },
+  "license": "UNLICENSED",
+  "packageManager": "pnpm@10.34.7",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeSmartAnd-Pro/mypassport.network-client-js.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
