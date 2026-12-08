@@ -1,6 +1,6 @@
 {
   "name": "@besmartandpro/mypassport.network-client",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Server-side mypassport.network client based on openid-client",
   "exports": {
